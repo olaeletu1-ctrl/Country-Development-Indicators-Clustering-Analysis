@@ -188,5 +188,7 @@ plot(
   xlab = "Countries",
   ylab = "Distance"
 )
+Conclusion
+The clustering analysis identifies three development profiles, revealing that health spending alone does not determine outcomes — despite similar GDP health expenditure, low-development countries experience far worse mortality and life expectancy than middle-development ones, highlighting the importance of institutional capacity.
 ```
 ---
